@@ -1,8 +1,8 @@
 {
-  "apkFileName": "Saelvo-v12.95.apk",
-  "b64File": "Saelvo-v12.95.apk.b64",
-  "notes": "v12.95 — 12-expert audit fix Batch 3 (P1-1..P1-5): SupabaseSync split into facade + 9 files (pure move, public contract unchanged), HTTP stack unified onto SupabaseRest (GoTrue anon-key fallback kept, PostgREST fail-closed), CLOSE pill 3.92:1 to 5.02:1 light mode, invoice line-remove named 'Remove line' with 48x48dp target, Play Store listing no longer sells Udhar (4 tabs).",
-  "sha256": "bf77a1c31dc9f4499e4ee968aa81454acd66d8cce0d4ce70eb3d0d1cfd7b4836",
-  "versionCode": 259,
-  "versionName": "12.95"
+  "apkFileName": "Saelvo-v12.96.apk",
+  "b64File": "Saelvo-v12.96.apk.b64",
+  "notes": "v12.96 — 12-expert audit fix Batch 4 (P1-6..P1-10): chart peak-glow pulses gated on visibility (stop off-screen), per-frame LinearGradient/RectF allocations removed from both charts' onDraw, Design.java 53 hex folded into role tokens (values byte-identical), card system unified to 16dp/2-4dp (frostRow 14dp to 16dp at 5 sites); P1-8 git remote is an owner action (see Saelvo-Git-Remote-Setup-2026-12-02.md).",
+  "sha256": "95cbc3c7dc10d61acf591ee16d9ae54317c6933ed84eddf1cd8d3548ee54af5f",
+  "versionCode": 260,
+  "versionName": "12.96"
 }
