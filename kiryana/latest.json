@@ -1,8 +1,8 @@
 {
-  "apkFileName": "Saelvo-v12.94.apk",
-  "b64File": "Saelvo-v12.94.apk.b64",
-  "notes": "v12.94 — 12-expert audit fix Batch 1 (P0-1..P0-5): delete propagation (zeroing delta for deleted sale days), cloud sign-in crash fix on API 26/27, cancelled sign-in no longer bricks sign-in, Sync now works again after leaving mid-sync, privacy policy + listing now disclose Supabase cloud sync.",
-  "sha256": "03affbeda374a70e2d1cc31486db3dffb6dfb950104f41560d86874f739bdfaa",
-  "versionCode": 258,
-  "versionName": "12.94"
+  "apkFileName": "Saelvo-v12.95.apk",
+  "b64File": "Saelvo-v12.95.apk.b64",
+  "notes": "v12.95 — 12-expert audit fix Batch 3 (P1-1..P1-5): SupabaseSync split into facade + 9 files (pure move, public contract unchanged), HTTP stack unified onto SupabaseRest (GoTrue anon-key fallback kept, PostgREST fail-closed), CLOSE pill 3.92:1 to 5.02:1 light mode, invoice line-remove named 'Remove line' with 48x48dp target, Play Store listing no longer sells Udhar (4 tabs).",
+  "sha256": "bf77a1c31dc9f4499e4ee968aa81454acd66d8cce0d4ce70eb3d0d1cfd7b4836",
+  "versionCode": 259,
+  "versionName": "12.95"
 }
