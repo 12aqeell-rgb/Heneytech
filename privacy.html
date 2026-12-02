@@ -25,7 +25,7 @@
   <h2>Information the app stores on your device</h2>
   <ul>
     <li><b>Sales entries</b> — the dates and sale amounts you type in.</li>
-    <li><b>Udhar (credit) records</b> — customer names and balances you add.</li>
+    <li><b>Udhar (credit) records</b> — previously stored customer names and balances. They remain on your device and in your backups; they are no longer synced.</li>
     <li><b>App settings</b> — your preferences such as profit percentage, monthly target, theme and reminder time.</li>
   </ul>
   <p>This information is stored only in the app's private storage on your phone. Uninstalling the app deletes it (unless you exported a backup or enabled sync, as below).</p>
@@ -34,7 +34,7 @@
   <p>If you tap "Sign in with Google", the app asks Google for permission to use Google Sheets and Google Drive <i>file</i> access. With your permission, the app:</p>
   <ul>
     <li>Reads your Google account <b>email address</b> so it can show which account is signed in.</li>
-    <li>Creates <b>one spreadsheet</b> ("Saelvo Sales") in <b>your own Google Drive</b> and keeps your sales entries backed up in it, plus your Udhar ledger (if you use it) on its "Udhar" tab.</li>
+    <li>Creates <b>one spreadsheet</b> ("Saelvo Sales") in <b>your own Google Drive</b> and keeps your sales entries backed up in it.</li>
     <li>Can only see and modify files that the app itself created — it cannot access your other Drive files.</li>
   </ul>
   <p>Your sign-in tokens are stored only on your device. No sales data is ever sent to the developer. With Google sync, data goes only to your own Google account; with cloud sync turned on, it also goes to your Supabase project (see below). You can sign out at any time in the app's Sync screen, and you can revoke the app's access at any time from your Google Account permissions page. Deleting the "Saelvo Sales" spreadsheet from your Drive removes the synced copy permanently.</p>
@@ -53,7 +53,7 @@
     <li>No advertising, no ads SDKs.</li>
     <li>No analytics or usage tracking.</li>
     <li>No selling, renting or sharing of personal data with third parties.</li>
-    <li>No access to your contacts, photos, messages, location or microphone. Customer names in Udhar records are typed in by you; if you enable Google sync, they are backed up only to the "Udhar" tab of your own "Saelvo Sales" spreadsheet, nowhere else.</li>
+    <li>No access to your contacts, photos, messages, location or microphone.</li>
   </ul>
 
   <h2>Backups you create</h2>
