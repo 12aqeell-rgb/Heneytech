@@ -1,8 +1,1 @@
-{
-  "apkFileName": "Saelvo-v12.96.apk",
-  "b64File": "Saelvo-v12.96.apk.b64",
-  "notes": "v12.96 — 12-expert audit fix Batch 4 (P1-6..P1-10): chart peak-glow pulses gated on visibility (stop off-screen), per-frame LinearGradient/RectF allocations removed from both charts' onDraw, Design.java 53 hex folded into role tokens (values byte-identical), card system unified to 16dp/2-4dp (frostRow 14dp to 16dp at 5 sites); P1-8 git remote is an owner action (see Saelvo-Git-Remote-Setup-2026-12-02.md).",
-  "sha256": "95cbc3c7dc10d61acf591ee16d9ae54317c6933ed84eddf1cd8d3548ee54af5f",
-  "versionCode": 260,
-  "versionName": "12.96"
-}
+{"apkFileName":"Saelvo-v12.97.apk","b64File":"Saelvo-v12.97.apk.b64","notes":"v12.97 — 12-expert audit fix Batch 5 (P1-11..P1-14 + P2-1): all 304 text sizes now use the Design.T_* scale constants (no size changed), CompareScreen's 18 hand-built surfaces migrated to one shared Design.shapeBg helper (pixels identical), cold start pays 1 Keystore decrypt instead of up to 4 (in-memory PIN-hash cache, UNREADABLE never cached, intro video/fallback/shimmer untouched), 25 silent catches on data paths now log (identifiers only), P2-1 unencrypted-DB fallback re-confirmed (SQLCipher migration deferred — needs a device-tested migration on a copy of real data).","sha256":"e5283e71e8789dd0d45324f1f9b9b1915c6e47b7906ecf3c8601fac7e9d6424d","versionCode":261,"versionName":"12.97"}
