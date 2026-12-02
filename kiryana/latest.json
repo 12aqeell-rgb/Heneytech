@@ -1,8 +1,8 @@
 {
-  "apkFileName": "Saelvo-v12.93.apk",
-  "b64File": "Saelvo-v12.93.apk.b64",
-  "notes": "v12.93 — Supabase Phase 3: shadow sync engine (op-log, version-checked push/pull, conflict UI, 7-day totals comparison). UI still reads local SQLite only; Sheets sync untouched.",
-  "sha256": "191efa39dd364406e069386477f42a30b64847919ef26bd84d4ab766bdbe2004",
-  "versionCode": 257,
-  "versionName": "12.93"
+  "apkFileName": "Saelvo-v12.94.apk",
+  "b64File": "Saelvo-v12.94.apk.b64",
+  "notes": "v12.94 — 12-expert audit fix Batch 1 (P0-1..P0-5): delete propagation (zeroing delta for deleted sale days), cloud sign-in crash fix on API 26/27, cancelled sign-in no longer bricks sign-in, Sync now works again after leaving mid-sync, privacy policy + listing now disclose Supabase cloud sync.",
+  "sha256": "03affbeda374a70e2d1cc31486db3dffb6dfb950104f41560d86874f739bdfaa",
+  "versionCode": 258,
+  "versionName": "12.94"
 }
