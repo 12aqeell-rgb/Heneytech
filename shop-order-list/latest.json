@@ -1,7 +1,1 @@
-{
- "apkFileName": "ShopOrderList-v1.45.apk",
- "b64File": "ShopOrderList-v1.45.apk.b64",
- "notes": "Quick quantity chips: on the Order tab, tap any quantity box and a row of common quantities appears above the keyboard - 1, 2, 3, 4, 5, 6, 10, 12, 24, 1/2kg, 1kg, 2kg, 5kg. One tap sets the quantity, no typing needed. The quantity you usually order for that item comes first, highlighted. Typing a quantity by hand still works exactly as before, and the supplier list is still item and quantity only.",
- "versionCode": 46,
- "versionName": "1.45"
-}
+{"apkFileName":"ShopOrderList-v1.46.apk","b64File":"ShopOrderList-v1.46.apk.b64","notes":"Quantity helper corrected: the preset quantity buttons are gone - the numbers stay yours. On the Order tab, tap any quantity box, type your number, and one kg button appears above the keyboard. Tap it and kg is added to what you typed (5 becomes 5kg, 1/2 becomes 1/2kg) only where you want it; tap it again to take kg back off. The button stays filled while kg is on. Typing by hand works exactly as before, and the supplier list is still item and quantity only.","versionCode":47,"versionName":"1.46"}
