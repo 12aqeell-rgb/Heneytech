@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.57.apk",
- "b64File": "ShopOrderList-v1.57.apk.b64",
- "notes": "Share double dab jaye to bhi aik hi image aur aik hi history banegi: Share dabate hi button band ho jata hai jab tak image ban kar share sheet na khul jaye, har share ki image ka naam alag hota hai taake purani share mein nayi order ki image na chali jaye, aur Copy double dabne se history mein duplicate entry nahi banegi.",
- "versionCode": 58,
- "versionName": "1.57"
+ "apkFileName": "ShopOrderList-v1.58.apk",
+ "b64File": "ShopOrderList-v1.58.apk.b64",
+ "notes": "Cart ab tick wali tartib mein hai: jis tartib mein dukaan mein ghoom kar item tick kiye, Order page, READY TO SEND table aur share wali image mein wahi tartib hogi, har card par usi number ka badge bhi hai. Total hamesha neeche nazar aayega: Share button ke oopar maroon patti mein item ki ginti aur Estimated total, scroll kahin bhi ho. Supplier badal kar wapas aao to cart wahi se khulega jahan chhoda tha.",
+ "versionCode": 59,
+ "versionName": "1.58"
 }
