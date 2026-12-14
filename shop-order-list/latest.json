@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.58.apk",
- "b64File": "ShopOrderList-v1.58.apk.b64",
- "notes": "Cart ab tick wali tartib mein hai: jis tartib mein dukaan mein ghoom kar item tick kiye, Order page, READY TO SEND table aur share wali image mein wahi tartib hogi, har card par usi number ka badge bhi hai. Total hamesha neeche nazar aayega: Share button ke oopar maroon patti mein item ki ginti aur Estimated total, scroll kahin bhi ho. Supplier badal kar wapas aao to cart wahi se khulega jahan chhoda tha.",
- "versionCode": 59,
- "versionName": "1.58"
+ "apkFileName": "ShopOrderList-v1.59.apk",
+ "b64File": "ShopOrderList-v1.59.apk.b64",
+ "notes": "Search ab maaf karti hai: lafz ultay seedhay likho ya spelling thodi alag ho, item phir bhi milega — 'chawal 3 star' se 3 Star Chawal, 'cheeni' se Chini, 'sabun' se Soap, 'chai' se Tapal. Sirf shuru ke harf likhne se bhi item aa jayega. Aur agar kisi category mein item na mile lekin doosri mein ho, to app khud bata kar 'Search all items' ka button degi — spelling ka ilzaam nahi lagega.",
+ "versionCode": 60,
+ "versionName": "1.59"
 }
