@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.54.apk",
- "b64File": "ShopOrderList-v1.54.apk.b64",
- "notes": "Buttons ungli ke hisaab se baray ho gaye hain: neeche walay tabs, quantity wala khana aur Clear \u2014 sab aaram se dabenge. Pencil aur cross (x) ke darmiyan jagah aa gayi hai taake naam badalte waqt galti se item na hat jaye. Aur agar galti se item hat bhi jaye to neeche Undo aa jayega \u2014 dabate hi item waisa hi wapas, quantity aur naam samait.",
- "versionCode": 55,
- "versionName": "1.54"
+ "apkFileName": "ShopOrderList-v1.55.apk",
+ "b64File": "ShopOrderList-v1.55.apk.b64",
+ "notes": "Cart total ab gold patti mein hai, lambi quantity poori dikhegi, aur katne walay button theek ho gaye hain. Khaali screen walay button poori chauraai ke hain, aur duplicates walay chips ab card se bahar nahi kat-te.",
+ "versionCode": 56,
+ "versionName": "1.55"
 }
