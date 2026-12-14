@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.50.apk",
- "b64File": "ShopOrderList-v1.50.apk.b64",
- "notes": "The order image is back to the previous table design: Order List title with the date, the teal # / Item / Qty header, and the familiar rows. The READY TO SEND preview in the app matches it again. Everything else stays the same, and prices still never go to the supplier - item and quantity only.",
- "versionCode": 51,
- "versionName": "1.50"
+ "apkFileName": "ShopOrderList-v1.51.apk",
+ "b64File": "ShopOrderList-v1.51.apk.b64",
+ "notes": "New Saelvo look: the app now wears Saelvo's colours - cream, maroon and gold - so it will sit right at home when it joins the Saelvo grid. Same app underneath: same items, same order, same cart, and prices still never go to the supplier - item and quantity only.",
+ "versionCode": 52,
+ "versionName": "1.51"
 }
