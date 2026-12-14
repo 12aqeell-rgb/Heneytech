@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.43.apk",
- "b64File": "ShopOrderList-v1.43.apk.b64",
- "notes": "Audit Batch 9 (visual polish): the last visual rough edges are cleaned up. Order history cards now have a two-line header with a clear expand arrow, so date, supplier, count and Repeat no longer crowd one row. The More tab has labelled App and Your data groups with icon medallions, and the version row now looks like information, not a button. Empty screens (search, Low stock, history, duplicates) explain themselves and offer a way back. The Selected section has its own pale band, your added items carry an Added badge, long names wrap instead of being cut, and badge spacing is consistent everywhere. The update prompt's Later/Close/Cancel is now a proper big button. Nothing about how it works has changed, and the supplier list is still item and quantity only.",
- "versionCode": 44,
- "versionName": "1.43"
+ "apkFileName": "ShopOrderList-v1.44.apk",
+ "b64File": "ShopOrderList-v1.44.apk.b64",
+ "notes": "Audit Batch 10 (final): small technical cleanups to finish the audit. Sharing a backup now warns it includes your prices, backup and restore run in the background, a backup file re-saved with a BOM restores fine while damaged files are rejected cleanly, merging duplicates keeps your place in the list, the Selected count shows the full total, prices are kept exact to the paisa, and TalkBack can reach the item menu. Nothing about how it works has changed, and the supplier list is still item and quantity only. The 13 December audit is now complete.",
+ "versionCode": 45,
+ "versionName": "1.44"
 }
