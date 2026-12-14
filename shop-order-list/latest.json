@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.52.apk",
- "b64File": "ShopOrderList-v1.52.apk.b64",
- "notes": "Quantity maths is honest now: 500g counts as half a kilo and 250ml as a quarter litre, so totals stay right. A nonsense quantity like abc, 0 or -5 is blocked before sending, with the row named. Dozen and range quantities ask you first and then go exactly as typed - the total never guesses them. Prices still never go to the supplier.",
- "versionCode": 53,
- "versionName": "1.52"
+ "apkFileName": "ShopOrderList-v1.53.apk",
+ "b64File": "ShopOrderList-v1.53.apk.b64",
+ "notes": "Quantity likhna tez ho gaya: quantity par tap karte hi purani quantity select ho jati hai, type karte hi nayi likh jati hai. Keyboard ka Next dabane se agle item ki quantity par chale jao ge, aakhri item par Done. Naam se bhi Next seedha usi item ki quantity par le jata hai. Search mein bhi tap karne par purani search select ho jati hai, aur quantity/naam mein autocorrect band hai taake spelling kharab na ho.",
+ "versionCode": 54,
+ "versionName": "1.53"
 }
