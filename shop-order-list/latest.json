@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.44.apk",
- "b64File": "ShopOrderList-v1.44.apk.b64",
- "notes": "Audit Batch 10 (final): small technical cleanups to finish the audit. Sharing a backup now warns it includes your prices, backup and restore run in the background, a backup file re-saved with a BOM restores fine while damaged files are rejected cleanly, merging duplicates keeps your place in the list, the Selected count shows the full total, prices are kept exact to the paisa, and TalkBack can reach the item menu. Nothing about how it works has changed, and the supplier list is still item and quantity only. The 13 December audit is now complete.",
- "versionCode": 45,
- "versionName": "1.44"
+ "apkFileName": "ShopOrderList-v1.45.apk",
+ "b64File": "ShopOrderList-v1.45.apk.b64",
+ "notes": "Quick quantity chips: on the Order tab, tap any quantity box and a row of common quantities appears above the keyboard - 1, 2, 3, 4, 5, 6, 10, 12, 24, 1/2kg, 1kg, 2kg, 5kg. One tap sets the quantity, no typing needed. The quantity you usually order for that item comes first, highlighted. Typing a quantity by hand still works exactly as before, and the supplier list is still item and quantity only.",
+ "versionCode": 46,
+ "versionName": "1.45"
 }
