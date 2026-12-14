@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.60.apk",
- "b64File": "ShopOrderList-v1.60.apk.b64",
- "notes": "Backup restore aur mehfooz ho gaya hai: kharab ya duplicate data chup chaap andar nahi jayega. Agar backup mein do itemon ka naam aik jaisa ho to doosre ko (2) laga kar alag kar diya jayega taake Share kabhi na ruke, aur ye baat restore se pehle bata bhi di jayegi. Ghalat pehchan walay item (jo list mein hain hi nahi) andar nahi aayenge. Aur agar restore phone mein save na ho sakay to app saaf bata degi, jhooti kamyabi nahi dikhayegi — safety copy More tab mein mehfooz rahegi.",
- "versionCode": 61,
- "versionName": "1.60"
+ "apkFileName": "ShopOrderList-v1.61.apk",
+ "b64File": "ShopOrderList-v1.61.apk.b64",
+ "notes": "Paisay ab 14,020 aise dikhenge — hazaar par comma, taake bara total aik nazar mein parha jaye. Ye har jagah hai: Estimated total, neeche wali maroon patti, cart ki gold patti wala line total, aur item ka rate. Aur agar phone ka font bara rakha ho to bhi total katega nahi — likhai khud thodi chhoti ho kar poori raqam dikhayegi, koi digit gayab nahi hoga. Supplier ko janay wali list mein paisay pehle bhi nahi thay, ab bhi nahi hain.",
+ "versionCode": 62,
+ "versionName": "1.61"
 }
