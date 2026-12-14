@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.56.apk",
- "b64File": "ShopOrderList-v1.56.apk.b64",
- "notes": "Tick karne par ab feel aayega: item tick hota dikhega, phir naram se Selected mein jayega aur wahan halki si pulse se pata chalega kahan gaya. Neeche Order List wala number bhi tick par pop hoga. Tez tez tick karne par bhi koi item nahi rukega, aur galti se doosra item tick hone se bhi hifazat hai.",
- "versionCode": 57,
- "versionName": "1.56"
+ "apkFileName": "ShopOrderList-v1.57.apk",
+ "b64File": "ShopOrderList-v1.57.apk.b64",
+ "notes": "Share double dab jaye to bhi aik hi image aur aik hi history banegi: Share dabate hi button band ho jata hai jab tak image ban kar share sheet na khul jaye, har share ki image ka naam alag hota hai taake purani share mein nayi order ki image na chali jaye, aur Copy double dabne se history mein duplicate entry nahi banegi.",
+ "versionCode": 58,
+ "versionName": "1.57"
 }
