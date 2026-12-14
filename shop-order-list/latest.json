@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.53.apk",
- "b64File": "ShopOrderList-v1.53.apk.b64",
- "notes": "Quantity likhna tez ho gaya: quantity par tap karte hi purani quantity select ho jati hai, type karte hi nayi likh jati hai. Keyboard ka Next dabane se agle item ki quantity par chale jao ge, aakhri item par Done. Naam se bhi Next seedha usi item ki quantity par le jata hai. Search mein bhi tap karne par purani search select ho jati hai, aur quantity/naam mein autocorrect band hai taake spelling kharab na ho.",
- "versionCode": 54,
- "versionName": "1.53"
+ "apkFileName": "ShopOrderList-v1.54.apk",
+ "b64File": "ShopOrderList-v1.54.apk.b64",
+ "notes": "Buttons ungli ke hisaab se baray ho gaye hain: neeche walay tabs, quantity wala khana aur Clear \u2014 sab aaram se dabenge. Pencil aur cross (x) ke darmiyan jagah aa gayi hai taake naam badalte waqt galti se item na hat jaye. Aur agar galti se item hat bhi jaye to neeche Undo aa jayega \u2014 dabate hi item waisa hi wapas, quantity aur naam samait.",
+ "versionCode": 55,
+ "versionName": "1.54"
 }
