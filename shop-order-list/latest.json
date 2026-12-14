@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.49.apk",
- "b64File": "ShopOrderList-v1.49.apk.b64",
- "notes": "The order image you share is now a clean receipt, much easier to read: a white card with a teal header showing the date and supplier, each item in bold, and the quantity in a teal pill so it stands out. Long item names wrap instead of being cut off. The READY TO SEND preview in the app matches the image exactly. Prices still never go to the supplier - item and quantity only.",
- "versionCode": 50,
- "versionName": "1.49"
+ "apkFileName": "ShopOrderList-v1.50.apk",
+ "b64File": "ShopOrderList-v1.50.apk.b64",
+ "notes": "The order image is back to the previous table design: Order List title with the date, the teal # / Item / Qty header, and the familiar rows. The READY TO SEND preview in the app matches it again. Everything else stays the same, and prices still never go to the supplier - item and quantity only.",
+ "versionCode": 51,
+ "versionName": "1.50"
 }
