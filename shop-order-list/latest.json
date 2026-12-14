@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.59.apk",
- "b64File": "ShopOrderList-v1.59.apk.b64",
- "notes": "Search ab maaf karti hai: lafz ultay seedhay likho ya spelling thodi alag ho, item phir bhi milega — 'chawal 3 star' se 3 Star Chawal, 'cheeni' se Chini, 'sabun' se Soap, 'chai' se Tapal. Sirf shuru ke harf likhne se bhi item aa jayega. Aur agar kisi category mein item na mile lekin doosri mein ho, to app khud bata kar 'Search all items' ka button degi — spelling ka ilzaam nahi lagega.",
- "versionCode": 60,
- "versionName": "1.59"
+ "apkFileName": "ShopOrderList-v1.60.apk",
+ "b64File": "ShopOrderList-v1.60.apk.b64",
+ "notes": "Backup restore aur mehfooz ho gaya hai: kharab ya duplicate data chup chaap andar nahi jayega. Agar backup mein do itemon ka naam aik jaisa ho to doosre ko (2) laga kar alag kar diya jayega taake Share kabhi na ruke, aur ye baat restore se pehle bata bhi di jayegi. Ghalat pehchan walay item (jo list mein hain hi nahi) andar nahi aayenge. Aur agar restore phone mein save na ho sakay to app saaf bata degi, jhooti kamyabi nahi dikhayegi — safety copy More tab mein mehfooz rahegi.",
+ "versionCode": 61,
+ "versionName": "1.60"
 }
