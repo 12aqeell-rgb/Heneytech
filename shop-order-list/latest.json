@@ -1,7 +1,7 @@
 {
- "apkFileName": "ShopOrderList-v1.48.apk",
- "b64File": "ShopOrderList-v1.48.apk.b64",
- "notes": "Cart feel refinement: the Order page cards are tighter now, so more items fit on screen without losing the detailed cart look. The line total always stays on one line, the kg button is a neat pill beside the quantity stepper instead of a big circle, the edit pencil is a proper drawn icon, and the quantity box sits in a tinted well. Nothing about how it works has changed, and the supplier list is still item and quantity only.",
- "versionCode": 49,
- "versionName": "1.48"
+ "apkFileName": "ShopOrderList-v1.49.apk",
+ "b64File": "ShopOrderList-v1.49.apk.b64",
+ "notes": "The order image you share is now a clean receipt, much easier to read: a white card with a teal header showing the date and supplier, each item in bold, and the quantity in a teal pill so it stands out. Long item names wrap instead of being cut off. The READY TO SEND preview in the app matches the image exactly. Prices still never go to the supplier - item and quantity only.",
+ "versionCode": 50,
+ "versionName": "1.49"
 }
