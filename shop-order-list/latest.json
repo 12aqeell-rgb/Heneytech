@@ -1,1 +1,7 @@
-{"apkFileName":"ShopOrderList-v1.46.apk","b64File":"ShopOrderList-v1.46.apk.b64","notes":"Quantity helper corrected: the preset quantity buttons are gone - the numbers stay yours. On the Order tab, tap any quantity box, type your number, and one kg button appears above the keyboard. Tap it and kg is added to what you typed (5 becomes 5kg, 1/2 becomes 1/2kg) only where you want it; tap it again to take kg back off. The button stays filled while kg is on. Typing by hand works exactly as before, and the supplier list is still item and quantity only.","versionCode":47,"versionName":"1.46"}
+{
+ "apkFileName": "ShopOrderList-v1.47.apk",
+ "b64File": "ShopOrderList-v1.47.apk.b64",
+ "notes": "Order page is now a detailed cart, like a website cart: every item has its own card with the full name (never cut off), category and supplier, badges, unit price, and a large line total. Quantity has all three controls together - minus and plus buttons, the box to type your own number, and the kg button in the card. Share and Copy stay pinned at the bottom while you scroll, and the READY TO SEND table is still below. Nothing else changed, and the supplier list is still item and quantity only.",
+ "versionCode": 48,
+ "versionName": "1.47"
+}
