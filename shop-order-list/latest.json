@@ -1,7 +1,1 @@
-{
- "apkFileName": "ShopOrderList-v1.61.apk",
- "b64File": "ShopOrderList-v1.61.apk.b64",
- "notes": "Paisay ab 14,020 aise dikhenge — hazaar par comma, taake bara total aik nazar mein parha jaye. Ye har jagah hai: Estimated total, neeche wali maroon patti, cart ki gold patti wala line total, aur item ka rate. Aur agar phone ka font bara rakha ho to bhi total katega nahi — likhai khud thodi chhoti ho kar poori raqam dikhayegi, koi digit gayab nahi hoga. Supplier ko janay wali list mein paisay pehle bhi nahi thay, ab bhi nahi hain.",
- "versionCode": 62,
- "versionName": "1.61"
-}
+{"apkFileName":"ShopOrderList-v1.62.apk","b64File":"ShopOrderList-v1.62.apk.b64","notes":"App ab narm chalegi — tab badalna, supplier badalna, category badalna, cart se card hatna, total badalna, sab smooth hoga, achanak jhatka nahi lagega. Quantity stepper se badhao to line total aur neeche wali patti ka total halka sa hil kar batayega ke rakam badli hai. Copy dabao to button par hi ✓ Copied nazar aayega. Koi cheez slow nahi hogi — har harkat pal bhar ki hai, tap kabhi rukega nahi.","versionCode":63,"versionName":"1.62"}
